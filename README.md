@@ -16,7 +16,10 @@ assets/glass-guide.js  glass comparator on glass-guide.html
 images/             30 photos
 downloads/          your product catalogue PDF
 sitemap.xml         all 19 URLs
-robots.txt          points at the sitemap
+robots.txt          search and AI crawler access, plus the sitemap
+llms.txt            short LLM-friendly site summary
+llms-full.txt       longer factual brief for assistants
+a4678b20b88bee7f93ab36e6a5e3db3b.txt  IndexNow key file
 CNAME               your domain (unchanged)
 SECURITY.md         security notes for this public static site
 ```
@@ -26,8 +29,11 @@ Keep the folder structure exactly as-is — `assets/` and `images/` must stay as
 ## Then do this (5 minutes, and it's the part that matters)
 
 1. Open **Google Search Console** → Sitemaps → submit `https://royaltydoorsandwindows.ca/sitemap.xml`
-2. Use **URL Inspection** → "Request indexing" on the 11 new pages
-3. Check `site:royaltydoorsandwindows.ca` in an incognito window over the next week to watch them appear
+2. Open **Bing Webmaster Tools**, import the Search Console property if offered, and submit the same sitemap
+3. After this SEO update is live, ping IndexNow so Bing, Yahoo, DuckDuckGo and Yandex recrawl:
+   `curl "https://api.indexnow.org/indexnow?url=https://royaltydoorsandwindows.ca/&key=a4678b20b88bee7f93ab36e6a5e3db3b"`
+4. Use **URL Inspection** → "Request indexing" on the homepage and city pages
+5. Check `site:royaltydoorsandwindows.ca` in an incognito window over the next week to watch them appear
 
 Without step 1 the new pages may take weeks to be found instead of days.
 
