@@ -431,10 +431,11 @@ section{padding:96px 0;}
 
 /* ---------- reviews ---------- */
 .reviews{background:var(--cream);}
-.review-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:8px;}
+.review-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:8px;}
 .review-card{
   background:var(--parchment);padding:26px 22px;display:flex;flex-direction:column;
   border-radius:var(--radius-sm);
+  width:calc((100% - 42px) / 4);
 }
 .review-stars{color:#1d1d1f;font-size:13px;letter-spacing:2px;margin-bottom:12px;}
 .review-quote{font-size:15px;line-height:1.45;color:var(--text-body);margin-bottom:16px;flex-grow:1;font-style:normal;}
@@ -444,8 +445,8 @@ section{padding:96px 0;}
 .rating-summary .stars{color:#1d1d1f;font-size:18px;letter-spacing:3px;}
 .rating-summary .rating-text{font-size:14px;color:var(--text-muted-light);}
 .reviews-cta{margin-top:32px;display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;}
-@media (max-width:1080px){.review-grid{grid-template-columns:repeat(2,1fr);}}
-@media (max-width:560px){.review-grid{grid-template-columns:1fr;}}
+@media (max-width:1080px){.review-card{width:calc((100% - 14px) / 2);}}
+@media (max-width:560px){.review-card{width:100%;}}
 
 /* ---------- partner ---------- */
 .partner{padding:96px 0;}
