@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#14110D">
 <title>Lifetime Installation Warranty — What&rsquo;s Covered | Royalty Doors &amp; Windows</title>
 <meta name="description" content="Exactly what the Royalty lifetime installation warranty covers, how it differs from the manufacturer product warranty, and how to make a claim.">
@@ -235,7 +237,7 @@
         <h2>Get In Touch</h2>
         <a href="tel:+16478305604">647-830-5604</a>
         <a href="mailto:royaltydoorsandwindows@gmail.com">royaltydoorsandwindows@gmail.com</a>
-        <a href="https://maps.app.goo.gl/gt1FoYvSChHoenLA9" target="_blank" rel="noopener">Serving the GTA — View on Google</a>
+        <a href="https://maps.app.goo.gl/gt1FoYvSChHoenLA9" target="_blank" rel="noopener noreferrer">Serving the GTA — View on Google</a>
       </div>
     </div>
     <div class="foot-bottom">
@@ -245,21 +247,7 @@
   </div>
 </footer>
 
-<script>
-(function(){
-  var t=document.getElementById('navToggle'),m=document.getElementById('mobileMenu');
-  if(!t||!m)return;
-  t.addEventListener('click',function(){
-    var o=t.getAttribute('aria-expanded')==='true';
-    t.setAttribute('aria-expanded',String(!o));
-    t.setAttribute('aria-label',o?'Open menu':'Close menu');
-    m.classList.toggle('open',!o);
-  });
-  window.addEventListener('resize',function(){
-    if(window.innerWidth>1100){m.classList.remove('open');t.setAttribute('aria-expanded','false');t.setAttribute('aria-label','Open menu');}
-  });
-})();
-</script>
+<script src="assets/site.js"></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
