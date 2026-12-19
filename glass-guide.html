@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#14110D">
 <title>Low-E Glass Guide: 180 vs 272 vs 366, Double vs Triple Pane &amp; Argon vs Krypton | Royalty Doors &amp; Windows</title>
 <meta name="description" content="What 180, 272 and 366 Low-E mean, why door glass differs from window glass, and whether krypton is real — with published manufacturer test data.">
@@ -420,7 +422,7 @@
         <h2>Get In Touch</h2>
         <a href="tel:+16478305604">647-830-5604</a>
         <a href="mailto:royaltydoorsandwindows@gmail.com">royaltydoorsandwindows@gmail.com</a>
-        <a href="https://maps.app.goo.gl/gt1FoYvSChHoenLA9" target="_blank" rel="noopener">Serving the GTA — View on Google</a>
+        <a href="https://maps.app.goo.gl/gt1FoYvSChHoenLA9" target="_blank" rel="noopener noreferrer">Serving the GTA — View on Google</a>
       </div>
     </div>
     <div class="foot-bottom">
@@ -430,69 +432,8 @@
   </div>
 </footer>
 
-<script>
-(function(){
-  var t = document.getElementById('navToggle');
-  var m = document.getElementById('mobileMenu');
-  if(!t || !m) return;
-  t.addEventListener('click', function(){
-    var open = t.getAttribute('aria-expanded') === 'true';
-    t.setAttribute('aria-expanded', String(!open));
-    t.setAttribute('aria-label', open ? 'Open menu' : 'Close menu');
-    m.classList.toggle('open', !open);
-  });
-  window.addEventListener('resize', function(){
-    if(window.innerWidth > 1100){
-      m.classList.remove('open');
-      t.setAttribute('aria-expanded','false');
-      t.setAttribute('aria-label','Open menu');
-    }
-  });
-})();
-</script>
-<script>
-var B=[
- {n:'Clear glass \u2014 no coating',s:'The baseline everything else is measured against.',vt:80,shgc:.72,u:.45,uv:52,coat:0},
- {n:'Low-E 180 \u2014 single Low-E',s:'One silver layer. Highest solar gain \u2014 built to let the winter sun in.',vt:77,shgc:.60,u:.26,uv:76,coat:1},
- {n:'Low-E\u00B2 272 \u2014 double Low-E',s:'Two silver layers. The balanced coating, and half of our standard package.',vt:70,shgc:.40,u:.25,uv:86,coat:1},
- {n:'Low-E\u00B3 366 \u2014 triple Low-E',s:'Three silver layers. Maximum solar control and UV protection.',vt:63,shgc:.27,u:.24,uv:96,coat:1}
-];
-function $(i){return document.getElementById(i);}
-function draw(coat){
-  var T=44,Bt=200,xs=[150,232],s='';
-  for(var i=0;i<xs.length;i++){
-    s+='<rect class="gc-pane" x="'+xs[i]+'" y="'+T+'" width="13" height="'+(Bt-T)+'"/>';
-    if(coat&&i===0){s+='<line class="gc-coat" x1="'+(xs[i]+13)+'" y1="'+T+'" x2="'+(xs[i]+13)+'" y2="'+Bt+'"/>';}
-  }
-  $('panes').innerHTML=s;
-}
-function render(i){
-  var b=B[i];
-  $('gcName').innerHTML=b.n; $('gcSub').textContent=b.s;
-  $('vVT').textContent=b.vt+'%'; $('vHT').textContent=b.shgc.toFixed(2);
-  $('vUV').textContent=b.uv+'%'; $('vU').textContent=b.u.toFixed(2);
-  $('bVT').style.setProperty('--w',b.vt+'%');
-  $('bHT').style.setProperty('--w',Math.round(b.shgc*100)+'%');
-  $('bUV').style.setProperty('--w',b.uv+'%');
-  $('bU').style.setProperty('--w',Math.round(Math.max(6,(0.50-b.u)/0.40*100))+'%');
-  $('rayVT').setAttribute('stroke-width',(b.vt/100*11).toFixed(1));
-  $('rayHT').setAttribute('stroke-width',(b.shgc*11).toFixed(1));
-  $('rayUV').setAttribute('stroke-width',Math.max(.7,(100-b.uv)/100*11).toFixed(1));
-  draw(b.coat);
-  var t=document.querySelectorAll('.gc-tab');
-  for(var k=0;k<t.length;k++){
-    if(k===i){t[k].classList.add('is-on');}else{t[k].classList.remove('is-on');}
-    t[k].setAttribute('aria-pressed',k===i);
-  }
-}
-(function(){
-  var t=document.querySelectorAll('.gc-tab');
-  for(var k=0;k<t.length;k++){
-    (function(el){el.addEventListener('click',function(){render(+el.getAttribute('data-i'));});})(t[k]);
-  }
-  render(2);
-})();
-</script>
+<script src="assets/site.js"></script>
+<script src="assets/glass-guide.js"></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",

@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Contact | Royalty Doors & Windows | GTA Installers</title>
 <meta name="description" content="Contact Royalty Doors & Windows for a free in-home consultation. Call 647-830-5604 or email us to get started.">
 <meta name="theme-color" content="#14110D">
@@ -100,7 +102,7 @@
       </div>
       <div class="contact-card">
         <h3>Find Us</h3>
-        <a href="https://maps.app.goo.gl/gt1FoYvSChHoenLA9" target="_blank" rel="noopener" class="big-link">View on Google Maps</a>
+        <a href="https://maps.app.goo.gl/gt1FoYvSChHoenLA9" target="_blank" rel="noopener noreferrer" class="big-link">View on Google Maps</a>
         <p>Serving 30+ cities across the GTA and Southern Ontario.</p>
       </div>
       <div class="contact-card">
@@ -171,7 +173,7 @@
         <h2>Get In Touch</h2>
         <a href="tel:+16478305604">647-830-5604</a>
         <a href="mailto:royaltydoorsandwindows@gmail.com">royaltydoorsandwindows@gmail.com</a>
-        <a href="https://maps.app.goo.gl/gt1FoYvSChHoenLA9" target="_blank" rel="noopener">Serving the GTA — View on Google</a>
+        <a href="https://maps.app.goo.gl/gt1FoYvSChHoenLA9" target="_blank" rel="noopener noreferrer">Serving the GTA — View on Google</a>
       </div>
     </div>
     <div class="foot-bottom">
@@ -181,26 +183,7 @@
   </div>
 </footer>
 
-<script>
-(function(){
-  var t = document.getElementById('navToggle');
-  var m = document.getElementById('mobileMenu');
-  if(!t || !m) return;
-  t.addEventListener('click', function(){
-    var open = t.getAttribute('aria-expanded') === 'true';
-    t.setAttribute('aria-expanded', String(!open));
-    t.setAttribute('aria-label', open ? 'Open menu' : 'Close menu');
-    m.classList.toggle('open', !open);
-  });
-  window.addEventListener('resize', function(){
-    if(window.innerWidth > 1100){
-      m.classList.remove('open');
-      t.setAttribute('aria-expanded','false');
-      t.setAttribute('aria-label','Open menu');
-    }
-  });
-})();
-</script>
+<script src="assets/site.js"></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",

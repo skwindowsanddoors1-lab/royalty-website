@@ -11,11 +11,14 @@ Upload the **entire contents** of this folder to your web root, replacing what's
 ```
 19 × .html          all pages
 assets/site.css     one stylesheet, shared by every page
+assets/site.js      shared mobile-nav script
+assets/glass-guide.js  glass comparator on glass-guide.html
 images/             30 photos
 downloads/          your product catalogue PDF
 sitemap.xml         all 19 URLs
 robots.txt          points at the sitemap
 CNAME               your domain (unchanged)
+SECURITY.md         security notes for this public static site
 ```
 
 Keep the folder structure exactly as-is — `assets/` and `images/` must stay as folders.
